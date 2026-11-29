@@ -13256,6 +13256,49 @@
       "subtype": "Ride",
       "type": "Ride",
       "year": 2026
+    },
+    {
+      "average_heartrate": 154.0,
+      "average_watts": 208.4,
+      "date": "2026-11-29",
+      "distance": 27780.1,
+      "elevation_gain": 226.0,
+      "hour": 7,
+      "max_heartrate": 171.0,
+      "moving_time": 2776.0,
+      "start_latlng": [
+        -11.705484,
+        166.984797
+      ],
+      "subtype": "VirtualRide",
+      "summary_polyline": "~~lfAavez^y@q@sC_@e@qDoAeAkDc@_DhBgBaCgDE]oC][_GMsA_@]y@e@sFbAuBdB_AA}@iDwBaC]wBcEeBo@oAn@mD`Ew@ZgA_@G{CiAUy@NmBnAkC[gBhAMlAe@`@kAOuAw@iACeErCkD^iAu@_AWAkBaAOeAj@y@lDs@BqDmAe@Vs@rBk@ZsIVcDtBk@zAaBtAiAtFs@|@sAAiEeC_CXaCtAwAdC{@nJe@~@{@j@_BJ{AQyEeC_B_@qElAaCIeDpCaFh@{@bAqA~DaAh@_GgFiF`@sEcC}De@mBl@{DzDgDJuAl@gAlCzAbFHzBSpAsApAsJdFc@v@WbCwBbAsApBv@fDbB`AJlBz@`B]jBuBf@Gj@`@X|AGPf@eBdB}DfAs@pJjB`H|EtFQ`H\\lBv@VnEmAxCuAfBiBvChCpA@\\q@Ay@uBeCB_CmAiB\\wAjDOtBiAbGgBzJgAfIDlJrBrJlGbDtFyA|HDdBk@h@cB\\mBzD?h@bAnAG`AaBh@_Az@eAm@m@d@h@`B{A`EZrFgEtCo@dBt@nCjBfAAxAcBvBeC\\y@fAAlJk@bDuAnBy@|CgDhBcAzCuBdAmArA}DnKKzFwAfEP|DhAbCvCrDlAv@jD~@dE`GjCtA`Hx@jEDtCg@zI_DfCYnG`BdGJRr@Ov@^l@~Ba@xCr@Pj@]h@sCL_@b@Cp@nDbCjBtCf@fCm@tFzBtBh@pBi@fBNpA_@d@kAPcD_AsBpBZxApB|A`@vB]PiA_@c@TEh@l@dBqAr@IfAb@`AnCnABtCn@jCtC~BtAvD`DlAhBnB~E~@lBs@fB@jAc@vAJjAd@d@nCx@~@h@?fAq@lBAp@h@fAlCnBZhCSjA}AdAKtAj@PlBpEvAxBcAtAiE_AsBiDuBQkBXcCvB}C`Fw@nAu@|@sA|MIt@WrAmB`FqCxAYnD\\jB}@z@GfEh@`CvAbJi@h@f@p@xB`Bl@bCL`C]tADtB_An@}BlAyApCqAzAyHjLuNdAcC|DqAdDsMg@eCLe@zIgAh@_Ae@wA_BBuAmAc@kBi@e@qDhB{@i@Mc@v@aBo@uBhAiMkAmBWoHoAqByGiAU_@@y@x@i@tGm@`CmDv@a@\\Df@tAx@p@n@vBl@RbDu@zBG|EoEZw@FsCtBwDN}Au@eBaF{@y@aAvAoEa@oF^c@nAK",
+      "type": "VirtualRide",
+      "year": 2026
+    },
+    {
+      "average_heartrate": 151.0,
+      "average_watts": 186.1,
+      "date": "2026-11-29",
+      "distance": 222.8,
+      "elevation_gain": 0.0,
+      "hour": 7,
+      "max_heartrate": 171.0,
+      "moving_time": 2834.0,
+      "subtype": "Ride",
+      "type": "Ride",
+      "year": 2026
+    },
+    {
+      "average_heartrate": 109.2,
+      "date": "2026-11-29",
+      "distance": 0.0,
+      "elevation_gain": 0.0,
+      "hour": 12,
+      "max_heartrate": 164.0,
+      "moving_time": 2896.0,
+      "subtype": "Workout",
+      "type": "Workout",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -22316,6 +22359,15 @@
           "distance": 398.7,
           "elevation_gain": 0.0,
           "moving_time": 1713.0
+        },
+        "2026-11-29": {
+          "activity_ids": [
+            "21166605138"
+          ],
+          "count": 1,
+          "distance": 222.8,
+          "elevation_gain": 0.0,
+          "moving_time": 2834.0
         }
       },
       "Run": {
@@ -23074,6 +23126,15 @@
           "distance": 45181.2,
           "elevation_gain": 184.0,
           "moving_time": 5044.0
+        },
+        "2026-11-29": {
+          "activity_ids": [
+            "21166561305"
+          ],
+          "count": 1,
+          "distance": 27780.1,
+          "elevation_gain": 226.0,
+          "moving_time": 2776.0
         }
       },
       "Walk": {
@@ -23171,11 +23232,20 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 2768.0
+        },
+        "2026-11-29": {
+          "activity_ids": [
+            "21169980617"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2896.0
         }
       }
     }
   },
-  "generated_at": "2026-11-28T22:01:44.154816+00:00",
+  "generated_at": "2026-11-29T22:02:04.433270+00:00",
   "other_bucket": "OtherSports",
   "repo": "joelmci/git-sweaty",
   "source": "strava",
