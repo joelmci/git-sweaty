@@ -16922,5 +16922,21 @@
     "start_date_local": "2026-11-29T12:24:12Z",
     "type": "Workout",
     "year": 2026
+  },
+  {
+    "average_heartrate": 134.3,
+    "average_watts": 390.2,
+    "date": "2026-11-30",
+    "distance": 8469.0,
+    "elevation_gain": 0.0,
+    "id": "21180726316",
+    "max_heartrate": 158.0,
+    "moving_time": 2707.0,
+    "name": "Afternoon Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-11-30T13:11:04Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
