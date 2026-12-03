@@ -13324,6 +13324,36 @@
       "subtype": "Workout",
       "type": "Workout",
       "year": 2026
+    },
+    {
+      "average_heartrate": 159.5,
+      "average_watts": 206.2,
+      "date": "2026-12-02",
+      "distance": 26402.4,
+      "elevation_gain": 186.0,
+      "hour": 10,
+      "max_heartrate": 190.0,
+      "moving_time": 2725.0,
+      "start_latlng": [
+        -11.636123,
+        166.972517
+      ],
+      "subtype": "VirtualRide",
+      "summary_polyline": "bo_fAu`cz^s@{Dt@wFsBwFx@_AvC?\\qEb@s@xBEzDhBTjClARl@h@cAxCx@nAjBHzEa@jC{C{@gCOsA~CgDF}DoBmFqFsESmAnA}ExD}AfA}ACaEoDaEO}@xB}BMqCxI}T^uDs@iCmFgBaAw@_AgBMeB|IkTtCq@~Bt@|@C|@k@tAqCbDQrBaAf@}AAcBaDqFf@kAfAo@fAAl@^xE|H|AhA`By@|A{EdBPjAhAHrEnC`BP|@Yx@uBt@o@fAAxKoArSxD|Et@tBrFj@fMyC`Bh@v@`F`@|KMdCkBjBWz@JjFt@fDbB|@nCGnGvA`BvAf@vClAt@hAgA`DoJn@[v@DdBfAl@zC~DJtA`AhApDIfEsArAsJ~Ei@z@YhCgBp@uA`BI`Ah@lBtB~AMxB}DzCe@K{@qAeBAMh@n@|@UjCs@\\oEJm@bCcB|@]|Ag@b@w@ESq@fAqB]oBnAeA]oAyBmA}AP}@z@NlCu@\\{@aAy@cChA_Eo@eEHaBpENrAeBQkA{@aBk@WgB^{AdA_B@TyGa@]eCK{CxC_Cv@yCPmE_AoBnCsC\\sDvBJb@hCXlDpAxCuAtCj@@p@w@d@{AD{C`AiEa@q@t@d@^hCPbAnAjBS|Bb@hCi@zBlAhCzFa@fB}@t@eBfEaD|@oCBaAaBcBy@}AyDwAr@m@O}AwDo@Ha@dBqA[{Ah@aAq@{@FIr@hCvCg@p@sB]u@s@c@}@TgAS[_Cm@_DFmAh@Fl@l@LzBa@ZXk@l@eCv@Wf@tDbBLlAa@tBnCfA`@hA_C~ByAZu@`Du@Gm@mAZ}AKiBcAeA}@G{A`@aAfCF~@x@z@K|@~@~A_BzAg@tCg@Ky@eBhAyCcAG}AxAYa@HmB]YqBbA_AhBaBWqBV_BaAEkAnAsFAmByAmCeDw@o@}@sByHr@aHuBcFp@gA`DCd@gFtAm@`F|Ad@l@JvBnBf@Fd@cA~Br@rAhBLjFe@fCaDkAuErCsCR}DoB{FsFwESeApAiFzD}A`AqANgBUiB_EeF|BsCKsCfIsSn@}Es@aCsFqBsAoAs@sBF_BxFqLxAuExCo@pBp@nACr@e@~A}CvCGvBcAf@}A@eBcDgFx@cBtAe@~@N`GfJnAr@|A{@lAiEx@S",
+      "type": "VirtualRide",
+      "year": 2026
+    },
+    {
+      "average_heartrate": 127.7,
+      "date": "2026-12-02",
+      "distance": 2100.0,
+      "elevation_gain": 0.0,
+      "hour": 20,
+      "max_heartrate": 164.0,
+      "moving_time": 2349.0,
+      "subtype": "Swim",
+      "type": "Swim",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -22831,6 +22861,15 @@
           "distance": 1400.0,
           "elevation_gain": 0.0,
           "moving_time": 1777.0
+        },
+        "2026-12-02": {
+          "activity_ids": [
+            "21209855413"
+          ],
+          "count": 1,
+          "distance": 2100.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2349.0
         }
       },
       "Tennis": {
@@ -23169,6 +23208,15 @@
           "distance": 27780.1,
           "elevation_gain": 226.0,
           "moving_time": 2776.0
+        },
+        "2026-12-02": {
+          "activity_ids": [
+            "21204390217"
+          ],
+          "count": 1,
+          "distance": 26402.4,
+          "elevation_gain": 186.0,
+          "moving_time": 2725.0
         }
       },
       "Walk": {
@@ -23288,7 +23336,7 @@
       }
     }
   },
-  "generated_at": "2026-12-02T12:54:09.682624+00:00",
+  "generated_at": "2026-12-03T17:02:40.917525+00:00",
   "other_bucket": "OtherSports",
   "repo": "joelmci/git-sweaty",
   "source": "strava",
