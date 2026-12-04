@@ -16989,5 +16989,42 @@
     "start_date_local": "2026-12-02T20:27:36Z",
     "type": "Swim",
     "year": 2026
+  },
+  {
+    "average_heartrate": 133.2,
+    "average_watts": 181.2,
+    "date": "2026-12-03",
+    "distance": 31230.4,
+    "elevation_gain": 208.0,
+    "id": "21221861084",
+    "max_heartrate": 147.0,
+    "moving_time": 3623.0,
+    "name": "Zwift - Pacer Group Ride with Betty",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-03T20:46:49Z",
+    "start_latlng": [
+      37.555386,
+      -77.462419
+    ],
+    "summary_polyline": "gxedFpaxwM^k@JIl@MVYJa@BmA^cA~CeGLO`@I`@F^RhBfBh@\\hLhFbG`Dr@RPANKPg@ToBfFeSTcABWF}V?aNFqFMS{BGy@GQGiAcA{F{DW]CSLg@p@uAzHqOf@y@BOUHOTyJfSO`@APBRR^tGnE|@v@\\Hn@BlB@LJ@RIfGA`^E~EQ|@qFdTOzAKb@KJOBw@WeCuAgCoAcLeFg@]sAuAg@_@a@I_@@]RU\\aDpGM`@ElAK`@WVk@LWV}DpHIN?HRQ~DsHVUj@OTYLc@?{@Tu@|CkGV_@^Mb@B\\PpBpBbAj@lKvEbG`Dp@RP?LIRc@RkB`G{UFyFB{]DeGGYSIiBA}@GQI}@w@_G_EY[GSBSPe@zSgb@xBeELINAZRjCtCvCnClBzAn@Xb@ELIb@s@t@mB~B}EdUyc@`CsErA}BvCuFpCyEXCTPdGjGTDPKjAaCPk@DkAK}ADo@Jk@~BuFnEmHzB_EdC}E\\{An@mArHiMdCqDfAsApPyLjCyCtAoAhDaArDsAXSPYBQAQIKKG[@sA\\_HzCmF|F{@h@iAd@cALwEOaATyGdAQ?CSf@q@@MGQUO[EiANKO?Wx@a@b@eA`@N`@f@ZH^GPQDM?]M[aBoB[SOCMFKJg@zAeJfQEb@N^hB|AVZCf@gCtFe@t@WLYIQQiJ{JmAiAKGO@WTwAxCqKlSO^Kb@Fb@|@hAtK~JHVEXKTsB`EkCnEwAnCuGtLQPg@Ic@Qy@y@gAa@}A{@gA_@wAQuB{ASAKH{@tAcd@x|@}Rx`@Gf@@TPb@j@d@|FzDJNBPM`@uQ|]eD`HqFlKUTe@LSRk@dBaDlGWRi@NUTM^CjAK`@eR`_@kEjIGNARDPJHN@XWrQs^zE_JTUj@MVUNa@BmAJc@`DqGd@m@b@E`@Hh@`@tAxAh@ZdLdFpGhDr@NNELMNi@NyAnF}SRaAH}U?sNDmGKUSGiBAy@GOI}@u@iGgEW_@?SJc@x@cBbTob@r@sAV[NANDxC`DvAnArAtA|AjAn@TP?\\S`@q@v@mBxBuEfU}c@`CsErA{BvCuFnCyEVIVNdGlGRFTIjA_CPk@HiAKgAAo@NcA~BuFzE_IxBaEzBkE\\{An@mArHgMfBkCdByB|PiMjEuE^SnBe@hDiAv@_@`@c@DO?QGOYIi@J",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "average_heartrate": 131.9,
+    "average_watts": 217.3,
+    "date": "2026-12-03",
+    "distance": 407.5,
+    "elevation_gain": 0.0,
+    "id": "21221870842",
+    "max_heartrate": 147.0,
+    "moving_time": 3645.0,
+    "name": "Evening Ride",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-03T20:46:18Z",
+    "type": "Ride",
+    "year": 2026
   }
 ]
