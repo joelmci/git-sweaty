@@ -17026,5 +17026,68 @@
     "start_date_local": "2026-12-03T20:46:18Z",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "average_heartrate": 146.3,
+    "average_watts": 396.0,
+    "date": "2026-12-07",
+    "distance": 7016.8,
+    "elevation_gain": 46.0,
+    "id": "21264091265",
+    "max_heartrate": 156.0,
+    "moving_time": 2307.0,
+    "name": "Lunch Run",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-07T12:13:54Z",
+    "start_latlng": [
+      51.051487,
+      -114.073706
+    ],
+    "summary_polyline": "ggrvHvbhwTf@fAr@bATh@b@zARh@r@xA\\h@f@fALb@Lp@@^Hh@DbANl@NVj@h@|@dBJLVn@FDPBFFBFPfAN`@D^d@hC`@fBPjAXlAtArHXnAj@fDl@vB\\v@h@v@f@bBVzANxAVjDTn@DX?\\QhAGlA@NC`DBlBMrHYtMAZKl@Cf@?jADjC@j@HfA@fBCr@OrAE`A?dBC~AGdAShB@lCAp@IrACnCDrBHbAL~@ZdAX~AL^`@n@PN`@RJJJZTlAj@hE@~BHrAN`BHnBEnA?DGF[RaBv@eAj@k@VEAGQ@m@QiA?IJUBOAaBGeAKaAEw@_@aBQeAGqBGk@]{Ak@}CUgBKm@a@qASgDBkB?kIAqEL}ELaCBaCD_AASCEDa@HiDH_G?_AEy@?}@Au@H{@C}AAsFCeDEyABg@Jo@?_@EQEq@ESQ]UYUaA{DyFaB}CUq@m@}E]aDe@_DGm@@YXeADW@WAk@UmBWkBWwA[eAYo@[aAo@uAc@eB?IDIPMnDaBPCp@UDEBi@EMOCOGSSIWI_AMo@Oc@Q_@m@aAk@gAiAiDmAmBUm@s@uAg@kAOc@CY?OJiA",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "average_heartrate": 174.1,
+    "average_watts": 252.8,
+    "date": "2026-12-07",
+    "distance": 11576.5,
+    "elevation_gain": 94.0,
+    "id": "21268171585",
+    "max_heartrate": 186.0,
+    "moving_time": 1126.0,
+    "name": "Zwift - TT: Stage 1 - Zwift TT - The Epiloch (B)",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-07T20:22:28Z",
+    "start_latlng": [
+      55.638832,
+      -5.218669
+    ],
+    "summary_polyline": "muqrIdb{^wAAQRMZK`@Cb@C|D@hABd@F`@Xx@\\n@`ApAh@bARx@VzAVp@v@|ATv@L~@BfAFrCCjAEd@I`@M\\QRUDSGe@_@U?ORI\\GdBE\\KXQLQBgAEa@XYj@a@lBMx@A`AB\\HZJV`@XlAHlAZh@DjCGPDPNNTTt@P|APxF@vACtAGt@On@KN]P{AI_ALm@Vw@p@Y^c@t@e@pAKl@AVAdBOh@_@n@WVe@\\[JaB@iAMo@DOHa@|@OJOBQCOKKUGYG}@GYMSOK_DaAw@KuF?e@HQLMTI\\SdB[t@sJfKkAjBwBlEe@p@i@\\WBm@Ii@_@SW]}@c@gB[aAc@u@g@g@WIm@CwBh@q@BYGk@a@c@w@Mc@SmAYeDUmAo@cB_B_Du@kBi@{BQyACm@DyAz@qGTkARc@JKZIf@HVVRb@BT@l@Gj@Ob@SZKDWAWMwAgBg@Y[DsApAOBQEOOMUm@yCM]QQUAURs@`BSZWRYDYM}@mAkBeDa@{@Ka@Ic@Cg@?uBEa@M[c@e@e@Ue@ImBEs@JiAp@[Ji@Be@Gc@Oy@e@qAYYWUc@Oo@CY?w@Js@Ti@xAmAh@s@\\]b@Ud@MlCYRKPUJ[NcA?c@Cc@K_@M[c@m@Ee@Bi@XgAP_@TOVCVHTLRTN^Jb@RxBVfAlA~CTPV@h@]pE{Gd@]TETFRPdAdBTPTDTCTKz@s@TGTBPTZv@NVPJR?d@Mv@_@lC_Cj@a@\\MZC\\LV\\rAvDT`@ZR\\CZWVe@`BoH`@uAZo@\\g@^[rAa@NKZ]Vg@XeARiAJoAFkBJs@VeATe@Z[h@[j@K\\FZVJN|@hCLTPHRCNUH_@JiAHc@N[PU|@WRMLWR_ALYRMRERDPPXt@RHtBInB|@pCp@zHfAdAFvBA\\HX`@Lp@@v@ApDDx@FZ`@bApAjBp@lAFTXhBHVfA|BRl@FXJz@JdFCdAE`@G^MXORSHSAc@]QIQHMTE\\G|AEZIVOLODcAEQB]Z_@bA]fBGv@@z@DZHXLP`@TdAFnB`@v@?zAIPF^`@JVPv@Hz@F|@JpF?tACv@OhASb@MJ[BkAI{@JgAf@_AbAi@bA_@pAKdA?hAIj@]n@a@b@q@b@g@HeA?iAO_@@",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "average_heartrate": 122.6,
+    "average_watts": 87.9,
+    "date": "2026-12-07",
+    "distance": 2112.6,
+    "elevation_gain": 7.0,
+    "id": "21268201078",
+    "max_heartrate": 130.0,
+    "moving_time": 317.0,
+    "name": "Zwift - Pacer Group Ride with Sofia",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-07T20:42:06Z",
+    "start_latlng": [
+      -21.714059,
+      166.1579
+    ],
+    "summary_polyline": "~locCuadu^iEBc@CIEEICKCq@@q@@KFIf@[POL_@Xe@HSHo@T{@TwB?_@AaB?MDORUj@c@b@i@p@m@b@i@`@[PUFKD[?m@KcC",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
