@@ -17089,5 +17089,83 @@
     "summary_polyline": "~locCuadu^iEBc@CIEEICKCq@@q@@KFIf@[POL_@Xe@HSHo@T{@TwB?_@AaB?MDORUj@c@b@i@p@m@b@i@`@[PUFKD[?m@KcC",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "average_heartrate": 133.1,
+    "average_watts": 159.1,
+    "date": "2026-12-08",
+    "distance": 3756.1,
+    "elevation_gain": 3.0,
+    "id": "21280684206",
+    "max_heartrate": 162.0,
+    "moving_time": 400.0,
+    "name": "Zwift - Pacer Group Ride with Betty",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-08T19:22:04Z",
+    "start_latlng": [
+      -21.70306,
+      166.181633
+    ],
+    "summary_polyline": "fancCytgu^`AXRJRNLRBXAXIVMVQPSNWJYDY?eBMcDCk@DuBp@OH]\\o@`AMLOHgANm@\\q@RYVEPAP@`@ENMF_AJm@N[NING^?PHhCG`@KJg@Zy@ZiBb@[Ra@f@Q^Gd@?v@Hb@Xp@b@h@x@j@bCjANJHNDR?f@KpA?T@VHTLTPNRJxCf@nANfHrANFXRpArAl@f@z@XjB`@zATbAVpC\\bCNbEJ^DZN`@XFHA@XRh@t@p@j@LRFTDV?T",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "average_heartrate": 179.5,
+    "average_watts": 251.7,
+    "date": "2026-12-08",
+    "distance": 20474.4,
+    "elevation_gain": 155.0,
+    "id": "21280935450",
+    "max_heartrate": 194.0,
+    "moving_time": 2015.0,
+    "name": "Zwift - Race: Zwift Racing League 2026/27 Round 2: Team Tempo - Open Lavender League Division 1 - Race 4 (C)",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-08T19:35:32Z",
+    "start_latlng": [
+      40.739652,
+      -73.978594
+    ],
+    "summary_polyline": "qetwFvmpbM@`[HjALn@HVZd@NLPHd@H`J?RCPILQHUDq@CgBGUMSOOSISAQBaGpAMAMGIOCQAmAEQIOMG]CsF@QIKSCW?mCDSLKPC~B@LFHN@R@xFCPGLKJKF_@@iIBy@EMMGWAWAuFC]MUUIUCU@UF_@f@qCzEEVAV@jNPl@Xd@n@v@LTFZ@lD?v@CXMTSJS@i@@i@ASAOOIWA_JA_@E[OUSKUASBgE|@Y@UGUQMWC_@@yBJ[POj@Ij@AjD@|RAxKDjFAtB?RBNLNl@Fn@Bp@@dIC`ICp@Q~ACp@@VFVHRLNp@b@pHjETTh@p@hKvGnGdExBzArAfAb@Vd@PPBf@@x@Gf@?d@Jr@^bMbKj@n@zBxC|AzAlBhCNNPDP@d@EPE`@S^[hDgEfAkAvAeBhA_CrByEHOLKNCND\\RdA|@vAfAxCtB~@l@t@ZfDjA`Ab@j@^fAtAdDdFnAdBj@l@|CbCzClCd@Rb@F`@@vAIX?VDh@TzApAVN`@LXDj@@j@Kh@Wb@c@xA}BtBoCfCsDnJaMvNaS`FgH`EmFxDqFlKgNjAeBzAcCRUVOXClT?REPMLQJWDs@BmAAs@Kq@Qk@MOQKe@CqN?e@Ee@Ie@Og@WMQIWCY@WPcAFqBDSFQLILDHN@REb@c@nAQZa@^eAt@o@^iFlCgH~Cg_Atb@mEhBgAXo@Ho@DyBBgMt@aDJWAk@MuFqA{@OS?QHMRqBjGqAbEqEtKw@dBYb@{CjDoDlEWPWJYHWBY?UMQScB}BMW_@iA[i@yBqCqAkAaG}EaDgCs@_@c@Mg@C}AHe@Gc@Qa@YmAcA_DwBwKgH}BaBqAw@w@Qa@OqAu@_BgAkC{A[SKMQc@Cg@Bi@ReBDuAA}\\CUISKQOKQIQCQBsFlAY@KCKIEOCwACOGMKIYEyF?OEKMGSAsCBQHMLGLApB@L@JFFL@b@AjFANELUPYDkJ@_@CMKGQCUCwGIWSMSEU?SBQJORqCvEIPERCT@hNBVFTXd@z@jAHVDX?~EEXMPQHU@oA?SCMOIUAY?iIA_@K]QSUIW?wEbAWAWISSI[?{BB]LWRKRE`ACpC@xNAxUB",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "average_heartrate": 141.7,
+    "average_watts": 95.1,
+    "date": "2026-12-08",
+    "distance": 2233.1,
+    "elevation_gain": 4.0,
+    "id": "21280967206",
+    "max_heartrate": 163.0,
+    "moving_time": 306.0,
+    "name": "Zwift - Pacer Group Ride with Taylor",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-08T20:09:37Z",
+    "start_latlng": [
+      -11.6491,
+      167.002032
+    ],
+    "summary_polyline": "`tafAquhz^WQ[I]?i@Jg@T[VY\\Od@@ZRd@jB~BPXL\\Fn@A^E\\Uz@Yd@c@XcAZ[@sAE[DKDUPOTo@~AMTQRc@PWDg@AWIk@[WIYC[?s@Je@Jo@ZQPIVQnAe@rAs@|AmBrDkAjCSn@EX?X@XHf@X|@h@x@",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "average_heartrate": 95.0,
+    "date": "2026-12-09",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21289927771",
+    "max_heartrate": 148.0,
+    "moving_time": 1875.0,
+    "name": "Afternoon Workout",
+    "raw_activity_type": "Workout",
+    "raw_type": "Workout",
+    "start_date_local": "2026-12-09T13:41:47Z",
+    "type": "Workout",
+    "year": 2026
   }
 ]
