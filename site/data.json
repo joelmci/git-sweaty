@@ -13505,6 +13505,24 @@
       "subtype": "Workout",
       "type": "Workout",
       "year": 2026
+    },
+    {
+      "average_heartrate": 137.6,
+      "average_watts": 171.4,
+      "date": "2026-12-19",
+      "distance": 9827.5,
+      "elevation_gain": 112.0,
+      "hour": 6,
+      "max_heartrate": 155.0,
+      "moving_time": 1212.0,
+      "start_latlng": [
+        -11.635577,
+        166.951498
+      ],
+      "subtype": "VirtualRide",
+      "summary_polyline": "ry_fAyb_z^r@g@b@e@HMDQ?OIa@SYg@a@cAo@WUI]?MHMXKh@Kh@GvCIv@B\\BJDHHBL?LEZIZMXIHKDMAYGIGIWFiHBQL]T]NEJDLNL\\f@fBr@~C\\fATVPHTDTCROHQBUA[UqAmBcHGq@@ODIHEj@Eh@MhBO`@Gh@QXQx@m@fEuDp@a@t@[REf@EhEFrAD|ANl@Jh@RVP^`@Xd@Tj@Ln@Dr@C`@CPQ\\yB~B]j@M`@Gb@Ax@NtFCp@IVSJY?i@M{Ai@a@EQ@]JYRa@`@}@jAWVYR]Ns@LoBN{HjAgB\\qBn@SLQLMPGVO`BCt@@t@Hx@LXVN\\B^Ez@SlC}@vA[bG{@vAKpAAt@BjAPbEjAnKzBvAd@TDR@REPKX_@\\gAh@eCTy@Re@VSPI\\ChBHp@IrAS\\C^?zAFt@Hn@NTNHHHZHfBFd@HPT`@bAjAV`@Ld@?TARGPMLSHqAXSHIT@T`@tABRERGPOJSBQEOI[YsA}Ae@e@i@[OCQ@MFMJQZUp@m@tBO`@KNMJQAOKc@k@wAmCYUOEQ@y@j@aIzEKL]l@QDOGUWm@oAa@iA{@oB[m@_@a@i@[YG]E_AA]Bq@L_@LOLGPCT?RHj@Lj@JRJPb@XdAf@LL?PGPUXq@l@kAn@OCy@_AOGa@EOGGOQcA]o@Y]SIQCS?QB]NWTQZI^APBNHLbAb@LNBRIv@@PFN\\P|@XLHHJ?NGLg@XIHCNLj@GL]Na@Jc@He@Be@GQIY[W]Sa@a@gAo@uB]{@q@iA_@_@y@e@i@ScEiAsAg@}A}@u@e@o@i@i@k@",
+      "type": "VirtualRide",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -23416,6 +23434,15 @@
           "distance": 26463.6,
           "elevation_gain": 162.0,
           "moving_time": 2721.0
+        },
+        "2026-12-19": {
+          "activity_ids": [
+            "21398188051"
+          ],
+          "count": 1,
+          "distance": 9827.5,
+          "elevation_gain": 112.0,
+          "moving_time": 1212.0
         }
       },
       "Walk": {
@@ -23544,7 +23571,7 @@
       }
     }
   },
-  "generated_at": "2026-12-18T19:31:18.561357+00:00",
+  "generated_at": "2026-12-19T19:00:30.180023+00:00",
   "other_bucket": "OtherSports",
   "repo": "joelmci/git-sweaty",
   "source": "strava",
