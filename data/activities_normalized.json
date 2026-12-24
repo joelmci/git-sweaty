@@ -17188,5 +17188,26 @@
     "summary_polyline": "ry_fAyb_z^r@g@b@e@HMDQ?OIa@SYg@a@cAo@WUI]?MHMXKh@Kh@GvCIv@B\\BJDHHBL?LEZIZMXIHKDMAYGIGIWFiHBQL]T]NEJDLNL\\f@fBr@~C\\fATVPHTDTCROHQBUA[UqAmBcHGq@@ODIHEj@Eh@MhBO`@Gh@QXQx@m@fEuDp@a@t@[REf@EhEFrAD|ANl@Jh@RVP^`@Xd@Tj@Ln@Dr@C`@CPQ\\yB~B]j@M`@Gb@Ax@NtFCp@IVSJY?i@M{Ai@a@EQ@]JYRa@`@}@jAWVYR]Ns@LoBN{HjAgB\\qBn@SLQLMPGVO`BCt@@t@Hx@LXVN\\B^Ez@SlC}@vA[bG{@vAKpAAt@BjAPbEjAnKzBvAd@TDR@REPKX_@\\gAh@eCTy@Re@VSPI\\ChBHp@IrAS\\C^?zAFt@Hn@NTNHHHZHfBFd@HPT`@bAjAV`@Ld@?TARGPMLSHqAXSHIT@T`@tABRERGPOJSBQEOI[YsA}Ae@e@i@[OCQ@MFMJQZUp@m@tBO`@KNMJQAOKc@k@wAmCYUOEQ@y@j@aIzEKL]l@QDOGUWm@oAa@iA{@oB[m@_@a@i@[YG]E_AA]Bq@L_@LOLGPCT?RHj@Lj@JRJPb@XdAf@LL?PGPUXq@l@kAn@OCy@_AOGa@EOGGOQcA]o@Y]SIQCS?QB]NWTQZI^APBNHLbAb@LNBRIv@@PFN\\P|@XLHHJ?NGLg@XIHCNLj@GL]Na@Jc@He@Be@GQIY[W]Sa@a@gAo@uB]{@q@iA_@_@y@e@i@ScEiAsAg@}A}@u@e@o@i@i@k@",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "average_heartrate": 140.6,
+    "average_watts": 165.9,
+    "date": "2026-12-24",
+    "distance": 17848.5,
+    "elevation_gain": 30.0,
+    "id": "21454201010",
+    "max_heartrate": 151.0,
+    "moving_time": 1851.0,
+    "name": "Zwift - Pacer Group Ride with World Record",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-24T06:07:51Z",
+    "start_latlng": [
+      -11.64596,
+      167.000538
+    ],
+    "summary_polyline": "hmbfAuehz^\\TR`@Bd@Kb@[ZyA`@_@TU^Kd@G`BBxHiAlNKpBDd@p@pAnCtCN`@Fv@ZTlBBvA`@t@BxAUzEwAzBi@v@@^RV\\XdATbCVjEL|ECzAMt@U\\sAbASr@CnBNbCVnBXp@h@f@bAZ`CIpAj@nCTp@VhAr@VZZhCh@r@h@Vl@Q\\g@vB_Hl@uAZ[b@Id@D`@NhA|@Lb@BnAR`@d@HxBEjAVh@j@r@tAZXx@J~AS~@i@^m@RiAGgAo@y@{@g@c@Kc@?qA`@e@d@o@nA]R{AKaCBOGGOG{AWm@qA_AeAQa@Hg@d@q@bBsBvGa@f@a@@[Sc@e@_@mCe@k@}@m@gA]qBMsAm@e@CkALe@Cu@W]W]q@Y{AUkDB{APs@pAcA\\k@LcA@eAImE[qFSyBW_Aq@o@s@KaDp@_EnAsAXgAAqA_@kBC[SKeAQ_@wC_De@aAFcCnAqOEuHH{ALa@VWxBy@Z{@Gq@S[iB{@a@e@Cs@JeBKq@]i@i@]_AYo@@WTO\\u@~C{@z@q@Di@[_@e@yCmFkA}As@]w@@i@Pm@d@c@p@E^Rl@rBjCXp@Fz@Af@e@zAm@f@iA\\sBCc@Je@h@_AtBk@^e@Hc@CqAk@a@GwALoAf@SZUrAi@|AqDrHoA~CCr@Hr@X~@d@x@b@b@j@Z|E|Af@r@L`AIdCS`AgBxEsFfNCp@V~@E^aBvAWf@B^NZ`CxBj@`AP|AK|AYv@c@^e@VqBf@m@d@m@xAc@nCBj@LZbBdArAjApAbBr@dB`@zAN~@?`AKp@Sl@wBtAUh@Ap@Ll@t@nAH^Oj@c@r@cA`A[JcE\\aBA]IWUO[?_@dC{EjBiAjDe@nB{@j@a@T[XuA?eAMcAe@_Bm@yAe@y@m@o@uAmA_B_AQk@?q@f@iCf@gAd@_@rBe@j@[b@c@Vm@LyAQoBe@{@kCcCQm@Xk@lA_ARYDa@YmAJq@dFeMjBcFXsAHkCQaA_@i@}@_@qDgAcAu@]k@_@_AMeA@a@`@qAfFmKb@sA\\eBz@g@dBW`@B|An@`@@p@Kr@m@v@mBT[",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
