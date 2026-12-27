@@ -13541,6 +13541,24 @@
       "summary_polyline": "hmbfAuehz^\\TR`@Bd@Kb@[ZyA`@_@TU^Kd@G`BBxHiAlNKpBDd@p@pAnCtCN`@Fv@ZTlBBvA`@t@BxAUzEwAzBi@v@@^RV\\XdATbCVjEL|ECzAMt@U\\sAbASr@CnBNbCVnBXp@h@f@bAZ`CIpAj@nCTp@VhAr@VZZhCh@r@h@Vl@Q\\g@vB_Hl@uAZ[b@Id@D`@NhA|@Lb@BnAR`@d@HxBEjAVh@j@r@tAZXx@J~AS~@i@^m@RiAGgAo@y@{@g@c@Kc@?qA`@e@d@o@nA]R{AKaCBOGGOG{AWm@qA_AeAQa@Hg@d@q@bBsBvGa@f@a@@[Sc@e@_@mCe@k@}@m@gA]qBMsAm@e@CkALe@Cu@W]W]q@Y{AUkDB{APs@pAcA\\k@LcA@eAImE[qFSyBW_Aq@o@s@KaDp@_EnAsAXgAAqA_@kBC[SKeAQ_@wC_De@aAFcCnAqOEuHH{ALa@VWxBy@Z{@Gq@S[iB{@a@e@Cs@JeBKq@]i@i@]_AYo@@WTO\\u@~C{@z@q@Di@[_@e@yCmFkA}As@]w@@i@Pm@d@c@p@E^Rl@rBjCXp@Fz@Af@e@zAm@f@iA\\sBCc@Je@h@_AtBk@^e@Hc@CqAk@a@GwALoAf@SZUrAi@|AqDrHoA~CCr@Hr@X~@d@x@b@b@j@Z|E|Af@r@L`AIdCS`AgBxEsFfNCp@V~@E^aBvAWf@B^NZ`CxBj@`AP|AK|AYv@c@^e@VqBf@m@d@m@xAc@nCBj@LZbBdArAjApAbBr@dB`@zAN~@?`AKp@Sl@wBtAUh@Ap@Ll@t@nAH^Oj@c@r@cA`A[JcE\\aBA]IWUO[?_@dC{EjBiAjDe@nB{@j@a@T[XuA?eAMcAe@_Bm@yAe@y@m@o@uAmA_B_AQk@?q@f@iCf@gAd@_@rBe@j@[b@c@Vm@LyAQoBe@{@kCcCQm@Xk@lA_ARYDa@YmAJq@dFeMjBcFXsAHkCQaA_@i@}@_@qDgAcAu@]k@_@_AMeA@a@`@qAfFmKb@sA\\eBz@g@dBW`@B|An@`@@p@Kr@m@v@mBT[",
       "type": "VirtualRide",
       "year": 2026
+    },
+    {
+      "average_heartrate": 165.0,
+      "average_watts": 210.0,
+      "date": "2026-12-27",
+      "distance": 20053.8,
+      "elevation_gain": 71.0,
+      "hour": 11,
+      "max_heartrate": 177.0,
+      "moving_time": 1846.0,
+      "start_latlng": [
+        -11.64791,
+        166.945123
+      ],
+      "subtype": "VirtualRide",
+      "summary_polyline": "d~afA_r|y^a@zBi@|AcFxIiB|Am@|CYt@}AlAgAd@mAX{@?kCUy@PSAKMDO\\Sl@SfBOJUMe@_@U[@uEbBa@@o@WkCwBUg@HoBTYhAKLe@CsALuAi@yDk@k@g@KgAh@}@@]Za@lAw@Xg@AQIWa@s@gCq@yABg@^kA`@s@rAsAPkA~@iAHc@UkA_CiGiBcGWkA@{@Rc@ZYv@Ub@Br@TdB`B^IFOCa@s@yAgBgFiAaBwAw@kHyBeCyA_BsAu@mAaAqCSuA?uAP{@d@s@lAcAfEqCn@aACg@U_@{BaBS_@Fc@\\OdAOLGDOmAmKCqBVsBp@gBfAuAxAaA`Bo@`Dw@xKmA`C_@fA]x@k@Ze@xAuDn@eA|AkAjBi@rB?jBl@jA`A~DlFdAj@nANbBKzF{@x[{IlAEl@d@Hf@?dBKjMY|BsApFgAlCGnJKn@OZYPoALuFH_AGa@c@Ui@sCyJw@eA}@e@s@BgAt@_@|@CbAVpA~GfN?Pi@^q@PsJvAq@d@M\\@`@TVn@HdKoAn@?LFBLc@\\mATcK~@KHA`@RTbAJjD_@lBD~APt@\\Tp@FbBJh@fB|BX`AEl@MRsBh@QP?Xn@rBXh@h@Pj@ERFRd@Ub@kB?e@NERJPz@\\FRGTOJm@BgBo@o@@cAVw@b@cArAcC`Bq@~@}@hDc@~COxB@bDh@|IGzB_@dCu@xBqEdIg@l@mAz@Wv@WbBYt@k@j@aAl@cCv@}@AmCUy@RQEIOh@a@n@OrAKRK@WM_@i@Uo@LaE|Aa@Co@YgCsBO]BuAJo@JKhAGNc@AsALqA[cDMe@m@i@g@IgAh@}@BQJa@jA[\\e@Li@C]Ys@iCu@yACg@\\kAh@cApAqAPkA~@iAHe@YkA_CmGeBsF[cB@g@Rc@Z]v@Uf@@p@VbB`B^IH_@Ia@eCyG_AeBe@a@aAg@kHyB{CgBkAeAm@y@u@iB_@uAMaAAaAJ_ATe@hAiA|EcDr@aAAg@Uc@}BcBQ_@Fa@`B]NEBOiA{KE{AL{Af@iB~@{A~@{@pBaAbEeArKmAtCe@bA]dA_AfC_GpAeApBu@|@G|@Bz@PhAf@|@x@rDdFp@d@v@TfBB|Em@vHkB",
+      "type": "VirtualRide",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -23470,6 +23488,15 @@
           "distance": 17848.5,
           "elevation_gain": 30.0,
           "moving_time": 1851.0
+        },
+        "2026-12-27": {
+          "activity_ids": [
+            "21488501101"
+          ],
+          "count": 1,
+          "distance": 20053.8,
+          "elevation_gain": 71.0,
+          "moving_time": 1846.0
         }
       },
       "Walk": {
@@ -23598,7 +23625,7 @@
       }
     }
   },
-  "generated_at": "2026-12-26T19:17:46.576633+00:00",
+  "generated_at": "2026-12-27T19:27:42.749736+00:00",
   "other_bucket": "OtherSports",
   "repo": "joelmci/git-sweaty",
   "source": "strava",
