@@ -17230,5 +17230,26 @@
     "summary_polyline": "d~afA_r|y^a@zBi@|AcFxIiB|Am@|CYt@}AlAgAd@mAX{@?kCUy@PSAKMDO\\Sl@SfBOJUMe@_@U[@uEbBa@@o@WkCwBUg@HoBTYhAKLe@CsALuAi@yDk@k@g@KgAh@}@@]Za@lAw@Xg@AQIWa@s@gCq@yABg@^kA`@s@rAsAPkA~@iAHc@UkA_CiGiBcGWkA@{@Rc@ZYv@Ub@Br@TdB`B^IFOCa@s@yAgBgFiAaBwAw@kHyBeCyA_BsAu@mAaAqCSuA?uAP{@d@s@lAcAfEqCn@aACg@U_@{BaBS_@Fc@\\OdAOLGDOmAmKCqBVsBp@gBfAuAxAaA`Bo@`Dw@xKmA`C_@fA]x@k@Ze@xAuDn@eA|AkAjBi@rB?jBl@jA`A~DlFdAj@nANbBKzF{@x[{IlAEl@d@Hf@?dBKjMY|BsApFgAlCGnJKn@OZYPoALuFH_AGa@c@Ui@sCyJw@eA}@e@s@BgAt@_@|@CbAVpA~GfN?Pi@^q@PsJvAq@d@M\\@`@TVn@HdKoAn@?LFBLc@\\mATcK~@KHA`@RTbAJjD_@lBD~APt@\\Tp@FbBJh@fB|BX`AEl@MRsBh@QP?Xn@rBXh@h@Pj@ERFRd@Ub@kB?e@NERJPz@\\FRGTOJm@BgBo@o@@cAVw@b@cArAcC`Bq@~@}@hDc@~COxB@bDh@|IGzB_@dCu@xBqEdIg@l@mAz@Wv@WbBYt@k@j@aAl@cCv@}@AmCUy@RQEIOh@a@n@OrAKRK@WM_@i@Uo@LaE|Aa@Co@YgCsBO]BuAJo@JKhAGNc@AsALqA[cDMe@m@i@g@IgAh@}@BQJa@jA[\\e@Li@C]Ys@iCu@yACg@\\kAh@cApAqAPkA~@iAHe@YkA_CmGeBsF[cB@g@Rc@Z]v@Uf@@p@VbB`B^IH_@Ia@eCyG_AeBe@a@aAg@kHyB{CgBkAeAm@y@u@iB_@uAMaAAaAJ_ATe@hAiA|EcDr@aAAg@Uc@}BcBQ_@Fa@`B]NEBOiA{KE{AL{Af@iB~@{A~@{@pBaAbEeArKmAtCe@bA]dA_AfC_GpAeApBu@|@G|@Bz@PhAf@|@x@rDdFp@d@v@TfBB|Em@vHkB",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "average_heartrate": 137.0,
+    "average_watts": 169.6,
+    "date": "2026-12-28",
+    "distance": 33702.4,
+    "elevation_gain": 12.0,
+    "id": "21504649338",
+    "max_heartrate": 152.0,
+    "moving_time": 3695.0,
+    "name": "Zwift - EZ Lightning Lap in Watopia",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-28T20:50:53Z",
+    "start_latlng": [
+      -11.64243,
+      166.919551
+    ],
+    "summary_polyline": "dk`fA_gxy^aA?OCMIQYE]@o@A_@O[c@q@I]?O@OFMd@[JKDMAa@W}@C_@Da@Lm@@_@COGMWQg@Ke@DUJMTGd@Bp@CJYf@CJIz@I`@MRGFUHo@FWFg@Zc@b@ULu@LYHSRIZHlIFLHHb@XHJDJJj@JZzAtAFLEJQTCJ?f@Jb@JVNRPRXJXB`K?\\El@S|AaA`GmCLG`@G^BLFtAnAf@^n@XpA`@^PJLR\\DP`@lB\\p@t@z@tBrBxChDZT^PnBr@ZPnM`Jv^xVnIfGJHDN?NGJMF_@E}NaDoLmCcJmBOCO?OBKJELANA~QOl@QZWT]Nq@FwBGuAIkQq@sG[aDUo@M[Oc@_@[g@Qm@C_@M}XB_AF]TWNCNArWzF`APNCJKDO@O?wTDa@P]ZS^I^?PB\\Ldm@za@|InGJHFN@NGLOFO?OCqOiDaLiCsJqBO@MFIJE^?|PA^I^OZUVYP_@Ho@Bw\\sA{F_@q@Ki@Wc@a@Q[Sk@G_@M}X@aAF]RYLGNANB~XhGN@NEHMD]?aUH]P[XQ^G^?NBLDZPtDjC~g@x]`IzFJJFL@NGLMFO?OCmOgDaLiCeJmBMCO?ODKHENANA|QG^O\\SV[P]Jo@Bg\\sAsEUq@Gq@Im@Ue@_@S[O]Mo@KgY@cABODMHMLILCN?jJtBrMrCPBNCJKDOBO?_UHa@P[\\S`@I`@BPD\\P`L`Il_@hWpJ`HHLBNENMFO@QCsOiDmKcCqJqBOCQ?MDKJENEpRG^QZUV]P_@H_@@i\\qAmG_@q@Mm@UWU_@g@Sm@Ga@MiY@q@D_@TYLGNANBzXfGNBNEJKBOBcA@sSH]TYZQ`@E`@BNDh@Zzd@t[fFjDfJtGJJFN?PILOBOAmIgBkRiEyJsBOBMFILE^?|PC`@I^QZUT]P]Fa@@y\\sA}F_@q@Km@Wc@a@S]Sm@Ea@M_YBcABOFOJKLGNCN@~XjGN@NEHMFa@?uTFa@P]ZS^IP?`@D^NzJbHla@zXxInGJLBNENMHO@a@GqOiDyFuA_Dq@wIiBOCO?ODKHELAP?`QC`@G^QZUV[Po@J_@?w[qAmF[q@E_@Gm@Uc@a@SYO]Mq@Cu@?_IIyN@a@BOTYLGNANB~Bf@",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
